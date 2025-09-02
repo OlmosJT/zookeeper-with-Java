@@ -1,0 +1,8 @@
+# Project exclude paths
+/.gradle/
+/build/
+/Topics/Text blocks/Mad SQL query/out/
+/Topics/Text blocks/Mad SQL query/out/production/classes/
+/Zookeeper with Java/task/build/
+/Zookeeper with Java/task/out/
+/Zookeeper with Java/task/out/production/classes/
